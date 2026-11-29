@@ -1,0 +1,23 @@
+{
+  "default": {
+    "paths": ["Features/**/*.feature"],
+    "require": [
+      "StepDefinition/**/*.js",
+      "Hooks/Hooks.js"
+    ],
+    "dryRun": false,
+    "tags": "@search or @login",
+    "format": [
+      "progress",
+      "html:Reports/CucumberHTMLReport.html",
+      "junit:Reports/CucumberXMLReport.xml",
+      "json:Reports/CucumberJSONReport.json",
+      "allure-cucumberjs/reporter"
+    ],
+    "formatOptions" : {
+      "resultDir" : "allure-results"
+    },
+    "parallel": 1,
+    "retry": 0
+  }
+}
